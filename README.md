@@ -36,11 +36,9 @@ Geospatial Developer with 8 years of experience in GIS, full-stack web developme
 
 ## 🔧 Tech Stack
 
-- **Languages**: JavaScript, TypeScript, Python, R, SQL  
-- **Frameworks**: React, Next.js, Node.js, React Native, Express  
-- **GIS Tools**: ArcGIS Pro, QGIS, Leaflet.js, Mapbox, OpenLayers.js  
-- **Cloud & DB**: Firebase, Oracle, PostgreSQL, Supabase, Google Cloud  
-- **Other Tools**: MS Power Platform (Power BI, Power Automate, Power Apps), Microsoft Teams, SharePoint, Git
+- **App Development**: Claude Code, Next.js, Node.js, NPM, OpenAI Codex, React, Tailwind CSS, TypeScript, VS Code
+- **Cloud, Databases & Platforms**: Firebase, Google Cloud, IBM MaaS360, MongoDB, MySQL, Oracle, PostgreSQL, Trimble Cityworks
+- **Data Science & GIS**: ArcGIS, AutoCAD, Google Earth Engine, Leaflet.js, Mapbox, Power BI, Python, QGIS, R
 
 ---
 
